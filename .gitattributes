@@ -1,0 +1,4 @@
+*.wav binary
+*.png binary
+validation/downloads/* -text
+validation/audio-initial-decode-failure.json -text

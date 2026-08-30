@@ -1,0 +1,24 @@
+id: H000132
+slug: auditory-stream-segregation-task
+title: Auditory Stream Segregation Task
+acquisition: behavior
+variant: html
+license: MIT
+language: Chinese
+canonical: false
+cognitive_domain:
+- auditory-perception
+- perceptual-grouping
+maturity: smoke_tested
+version:
+  release_tag: v0.1.0
+contracts:
+  taps: v0.2.0
+runtime:
+  profile: web
+  entrypoint: main.ts
+evidence:
+- https://pubmed.ncbi.nlm.nih.gov/5567132/
+- https://doi.org/10.3389/fnhum.2011.00074
+maintainer:
+- TaskBeacon

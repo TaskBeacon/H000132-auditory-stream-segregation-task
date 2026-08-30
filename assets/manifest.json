@@ -1,0 +1,2443 @@
+{
+  "g2_fast_short": {
+    "gap_semitones": 2,
+    "rate": "fast",
+    "slot_s": 0.125,
+    "exposure_s": 4,
+    "a_hz": 890.8987181403393,
+    "b_hz": 1000,
+    "triplets": 8,
+    "audio_file": "assets/audio/g2_fast_short.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples": 192000,
+    "peak_pcm": 3932,
+    "sha256": "704e870f940bfa8ca8f1aca7b586257d2f18a0ef0714430e293ce12d215ad025",
+    "events": [
+      {
+        "onset_sample": 0,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 6000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 12000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 24000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 30000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 36000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 48000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 54000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 60000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 72000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 78000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 84000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 96000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 102000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 108000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 120000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 126000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 132000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 144000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 150000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 156000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 168000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 174000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 180000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      }
+    ]
+  },
+  "g2_fast_long": {
+    "gap_semitones": 2,
+    "rate": "fast",
+    "slot_s": 0.125,
+    "exposure_s": 12,
+    "a_hz": 890.8987181403393,
+    "b_hz": 1000,
+    "triplets": 24,
+    "audio_file": "assets/audio/g2_fast_long.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples": 576000,
+    "peak_pcm": 3932,
+    "sha256": "a71aaf7e8f3b9935f0bc256d0d31de5c95f219e2f709a2baca5e86dc52fb3f17",
+    "events": [
+      {
+        "onset_sample": 0,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 6000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 12000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 24000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 30000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 36000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 48000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 54000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 60000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 72000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 78000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 84000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 96000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 102000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 108000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 120000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 126000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 132000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 144000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 150000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 156000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 168000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 174000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 180000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 192000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 198000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 204000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 216000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 222000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 228000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 240000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 246000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 252000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 264000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 270000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 276000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 288000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 294000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 300000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 312000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 318000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 324000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 336000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 342000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 348000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 360000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 366000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 372000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 384000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 390000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 396000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 408000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 414000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 420000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 432000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 438000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 444000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 456000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 462000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 468000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 480000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 486000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 492000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 504000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 510000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 516000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 528000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 534000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 540000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 552000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 558000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 564000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      }
+    ]
+  },
+  "g2_slow_short": {
+    "gap_semitones": 2,
+    "rate": "slow",
+    "slot_s": 0.25,
+    "exposure_s": 4,
+    "a_hz": 890.8987181403393,
+    "b_hz": 1000,
+    "triplets": 4,
+    "audio_file": "assets/audio/g2_slow_short.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples": 192000,
+    "peak_pcm": 3932,
+    "sha256": "13f0a162fdfcd788a57dbca912c87d60bb4e2b0ca4eb4dbdccc97c3740c8b1cc",
+    "events": [
+      {
+        "onset_sample": 0,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 12000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 24000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 48000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 60000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 72000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 96000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 108000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 120000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 144000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 156000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 168000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      }
+    ]
+  },
+  "g2_slow_long": {
+    "gap_semitones": 2,
+    "rate": "slow",
+    "slot_s": 0.25,
+    "exposure_s": 12,
+    "a_hz": 890.8987181403393,
+    "b_hz": 1000,
+    "triplets": 12,
+    "audio_file": "assets/audio/g2_slow_long.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples": 576000,
+    "peak_pcm": 3932,
+    "sha256": "6de24e1fcada897d1cafa5991facbcc88b15b163533aaf7efacc775dd07425ed",
+    "events": [
+      {
+        "onset_sample": 0,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 12000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 24000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 48000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 60000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 72000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 96000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 108000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 120000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 144000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 156000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 168000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 192000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 204000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 216000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 240000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 252000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 264000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 288000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 300000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 312000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 336000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 348000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 360000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 384000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 396000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 408000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 432000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 444000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 456000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 480000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 492000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 504000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 528000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      },
+      {
+        "onset_sample": 540000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 552000,
+        "samples": 4800,
+        "frequency_hz": 890.8987181403393
+      }
+    ]
+  },
+  "g6_fast_short": {
+    "gap_semitones": 6,
+    "rate": "fast",
+    "slot_s": 0.125,
+    "exposure_s": 4,
+    "a_hz": 707.1067811865474,
+    "b_hz": 1000,
+    "triplets": 8,
+    "audio_file": "assets/audio/g6_fast_short.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples": 192000,
+    "peak_pcm": 3932,
+    "sha256": "2013d862c8ecda500cbdbca0386bdd5af1f243c1de56b17b952b13289c72356d",
+    "events": [
+      {
+        "onset_sample": 0,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 6000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 12000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 24000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 30000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 36000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 48000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 54000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 60000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 72000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 78000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 84000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 96000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 102000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 108000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 120000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 126000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 132000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 144000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 150000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 156000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 168000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 174000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 180000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      }
+    ]
+  },
+  "g6_fast_long": {
+    "gap_semitones": 6,
+    "rate": "fast",
+    "slot_s": 0.125,
+    "exposure_s": 12,
+    "a_hz": 707.1067811865474,
+    "b_hz": 1000,
+    "triplets": 24,
+    "audio_file": "assets/audio/g6_fast_long.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples": 576000,
+    "peak_pcm": 3932,
+    "sha256": "3a7b6de0d23ca283ae4838f1d1073011fc5cc5e297f64424fdbfccebee9ef1b7",
+    "events": [
+      {
+        "onset_sample": 0,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 6000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 12000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 24000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 30000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 36000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 48000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 54000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 60000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 72000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 78000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 84000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 96000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 102000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 108000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 120000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 126000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 132000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 144000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 150000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 156000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 168000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 174000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 180000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 192000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 198000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 204000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 216000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 222000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 228000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 240000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 246000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 252000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 264000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 270000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 276000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 288000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 294000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 300000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 312000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 318000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 324000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 336000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 342000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 348000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 360000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 366000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 372000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 384000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 390000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 396000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 408000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 414000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 420000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 432000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 438000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 444000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 456000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 462000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 468000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 480000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 486000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 492000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 504000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 510000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 516000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 528000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 534000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 540000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 552000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 558000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 564000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      }
+    ]
+  },
+  "g6_slow_short": {
+    "gap_semitones": 6,
+    "rate": "slow",
+    "slot_s": 0.25,
+    "exposure_s": 4,
+    "a_hz": 707.1067811865474,
+    "b_hz": 1000,
+    "triplets": 4,
+    "audio_file": "assets/audio/g6_slow_short.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples": 192000,
+    "peak_pcm": 3932,
+    "sha256": "dfa9aef28cd61490508b32c36ea0ff94c20e54bf00fcc3ca05c6637caa7ebf6c",
+    "events": [
+      {
+        "onset_sample": 0,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 12000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 24000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 48000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 60000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 72000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 96000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 108000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 120000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 144000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 156000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 168000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      }
+    ]
+  },
+  "g6_slow_long": {
+    "gap_semitones": 6,
+    "rate": "slow",
+    "slot_s": 0.25,
+    "exposure_s": 12,
+    "a_hz": 707.1067811865474,
+    "b_hz": 1000,
+    "triplets": 12,
+    "audio_file": "assets/audio/g6_slow_long.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples": 576000,
+    "peak_pcm": 3932,
+    "sha256": "df40620c0b233c9137a9b7bd9fe042dda7808f39a22a3348217a171ed393a617",
+    "events": [
+      {
+        "onset_sample": 0,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 12000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 24000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 48000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 60000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 72000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 96000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 108000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 120000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 144000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 156000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 168000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 192000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 204000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 216000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 240000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 252000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 264000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 288000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 300000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 312000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 336000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 348000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 360000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 384000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 396000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 408000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 432000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 444000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 456000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 480000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 492000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 504000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 528000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 540000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 552000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      }
+    ]
+  },
+  "g12_fast_short": {
+    "gap_semitones": 12,
+    "rate": "fast",
+    "slot_s": 0.125,
+    "exposure_s": 4,
+    "a_hz": 500.0,
+    "b_hz": 1000,
+    "triplets": 8,
+    "audio_file": "assets/audio/g12_fast_short.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples": 192000,
+    "peak_pcm": 3932,
+    "sha256": "de1d469ae08dfde8c17d784fcfa26e8021a2fc8757fa0e832ad8b16f6d8c18d1",
+    "events": [
+      {
+        "onset_sample": 0,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 6000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 12000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 24000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 30000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 36000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 48000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 54000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 60000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 72000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 78000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 84000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 96000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 102000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 108000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 120000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 126000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 132000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 144000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 150000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 156000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 168000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 174000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 180000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      }
+    ]
+  },
+  "g12_fast_long": {
+    "gap_semitones": 12,
+    "rate": "fast",
+    "slot_s": 0.125,
+    "exposure_s": 12,
+    "a_hz": 500.0,
+    "b_hz": 1000,
+    "triplets": 24,
+    "audio_file": "assets/audio/g12_fast_long.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples": 576000,
+    "peak_pcm": 3932,
+    "sha256": "df7c267a58ffa3997eed6bafc431628c69db978cb9725d0cff37b3b345a9c062",
+    "events": [
+      {
+        "onset_sample": 0,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 6000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 12000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 24000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 30000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 36000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 48000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 54000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 60000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 72000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 78000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 84000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 96000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 102000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 108000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 120000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 126000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 132000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 144000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 150000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 156000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 168000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 174000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 180000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 192000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 198000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 204000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 216000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 222000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 228000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 240000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 246000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 252000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 264000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 270000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 276000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 288000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 294000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 300000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 312000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 318000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 324000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 336000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 342000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 348000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 360000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 366000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 372000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 384000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 390000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 396000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 408000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 414000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 420000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 432000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 438000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 444000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 456000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 462000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 468000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 480000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 486000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 492000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 504000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 510000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 516000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 528000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 534000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 540000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 552000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 558000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 564000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      }
+    ]
+  },
+  "g12_slow_short": {
+    "gap_semitones": 12,
+    "rate": "slow",
+    "slot_s": 0.25,
+    "exposure_s": 4,
+    "a_hz": 500.0,
+    "b_hz": 1000,
+    "triplets": 4,
+    "audio_file": "assets/audio/g12_slow_short.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples": 192000,
+    "peak_pcm": 3932,
+    "sha256": "18270af630120f24fcdb9c1106c55f9cce5d9eed3a4824d8aad6edfe8c510029",
+    "events": [
+      {
+        "onset_sample": 0,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 12000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 24000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 48000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 60000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 72000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 96000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 108000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 120000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 144000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 156000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 168000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      }
+    ]
+  },
+  "g12_slow_long": {
+    "gap_semitones": 12,
+    "rate": "slow",
+    "slot_s": 0.25,
+    "exposure_s": 12,
+    "a_hz": 500.0,
+    "b_hz": 1000,
+    "triplets": 12,
+    "audio_file": "assets/audio/g12_slow_long.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples": 576000,
+    "peak_pcm": 3932,
+    "sha256": "92124ea34b46ad60b5b6f3368831a73aac2e234f8d0547de04746110f4c90479",
+    "events": [
+      {
+        "onset_sample": 0,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 12000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 24000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 48000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 60000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 72000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 96000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 108000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 120000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 144000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 156000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 168000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 192000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 204000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 216000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 240000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 252000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 264000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 288000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 300000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 312000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 336000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 348000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 360000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 384000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 396000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 408000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 432000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 444000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 456000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 480000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 492000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 504000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 528000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      },
+      {
+        "onset_sample": 540000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 552000,
+        "samples": 4800,
+        "frequency_hz": 500.0
+      }
+    ]
+  },
+  "check": {
+    "gap_semitones": 6,
+    "rate": "fast",
+    "slot_s": 0.125,
+    "exposure_s": 2,
+    "a_hz": 707.1067811865474,
+    "b_hz": 1000,
+    "triplets": 4,
+    "audio_file": "assets/audio/check.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples": 96000,
+    "peak_pcm": 3932,
+    "sha256": "7b73002e9cfd942a5e67a9ba598258aecc535146c8f21aa4fc0ba2d1efa03623",
+    "events": [
+      {
+        "onset_sample": 0,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 6000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 12000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 24000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 30000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 36000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 48000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 54000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 60000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 72000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      },
+      {
+        "onset_sample": 78000,
+        "samples": 4800,
+        "frequency_hz": 1000
+      },
+      {
+        "onset_sample": 84000,
+        "samples": 4800,
+        "frequency_hz": 707.1067811865474
+      }
+    ]
+  }
+}

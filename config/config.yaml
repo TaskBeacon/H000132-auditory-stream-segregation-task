@@ -1,0 +1,396 @@
+subinfo_fields:
+- name: subject_id
+  type: int
+  constraints:
+    min: 101
+    max: 999
+    digits: 3
+subinfo_mapping:
+  subject_id: 被试编号（3位数字）
+  Participant Information: 被试信息
+  registration_failed: 登记失败
+  registration_successful: 登记成功
+  invalid_input: '{field} 输入无效'
+window:
+  size:
+  - 1280
+  - 800
+  units: pix
+  screen: 0
+  bg_color: white
+  fullscreen: false
+  monitor_width_cm: 35.5
+  monitor_distance_cm: 60
+task:
+  task_name: Auditory Stream Segregation Task
+  save_path: ./outputs/human
+  language: Chinese
+  voice_enabled: false
+  voice_name: zh-CN-YunyangNeural
+  total_blocks: 2
+  total_trials: 24
+  trial_per_block: 12
+  conditions:
+  - g2_fast_short
+  - g2_fast_long
+  - g2_slow_short
+  - g2_slow_long
+  - g6_fast_short
+  - g6_fast_long
+  - g6_slow_short
+  - g6_slow_long
+  - g12_fast_short
+  - g12_fast_long
+  - g12_slow_short
+  - g12_slow_long
+  condition_weights: null
+  key_list:
+  - space
+  - '1'
+  - '2'
+  - '3'
+  continue_key: space
+  report_keys:
+  - '1'
+  - '2'
+  one_key: '1'
+  two_key: '2'
+  check_keys:
+  - '1'
+  - '2'
+  - '3'
+  check_accept_key: '1'
+  check_repeat_key: '2'
+  check_attempts: 3
+  seed_mode: same_across_sub
+  overall_seed: 132031
+  response_mode: keyboard
+  hide_cursor: false
+  delta: 0
+  material_version: aba-authored-v1
+  condition_specs:
+    g2_fast_short:
+      gap_semitones: 2
+      rate: fast
+      slot_s: 0.125
+      exposure_s: 4
+      a_hz: 890.8987181403393
+      b_hz: 1000
+      triplets: 8
+      audio_file: assets/audio/g2_fast_short.wav
+    g2_fast_long:
+      gap_semitones: 2
+      rate: fast
+      slot_s: 0.125
+      exposure_s: 12
+      a_hz: 890.8987181403393
+      b_hz: 1000
+      triplets: 24
+      audio_file: assets/audio/g2_fast_long.wav
+    g2_slow_short:
+      gap_semitones: 2
+      rate: slow
+      slot_s: 0.25
+      exposure_s: 4
+      a_hz: 890.8987181403393
+      b_hz: 1000
+      triplets: 4
+      audio_file: assets/audio/g2_slow_short.wav
+    g2_slow_long:
+      gap_semitones: 2
+      rate: slow
+      slot_s: 0.25
+      exposure_s: 12
+      a_hz: 890.8987181403393
+      b_hz: 1000
+      triplets: 12
+      audio_file: assets/audio/g2_slow_long.wav
+    g6_fast_short:
+      gap_semitones: 6
+      rate: fast
+      slot_s: 0.125
+      exposure_s: 4
+      a_hz: 707.1067811865474
+      b_hz: 1000
+      triplets: 8
+      audio_file: assets/audio/g6_fast_short.wav
+    g6_fast_long:
+      gap_semitones: 6
+      rate: fast
+      slot_s: 0.125
+      exposure_s: 12
+      a_hz: 707.1067811865474
+      b_hz: 1000
+      triplets: 24
+      audio_file: assets/audio/g6_fast_long.wav
+    g6_slow_short:
+      gap_semitones: 6
+      rate: slow
+      slot_s: 0.25
+      exposure_s: 4
+      a_hz: 707.1067811865474
+      b_hz: 1000
+      triplets: 4
+      audio_file: assets/audio/g6_slow_short.wav
+    g6_slow_long:
+      gap_semitones: 6
+      rate: slow
+      slot_s: 0.25
+      exposure_s: 12
+      a_hz: 707.1067811865474
+      b_hz: 1000
+      triplets: 12
+      audio_file: assets/audio/g6_slow_long.wav
+    g12_fast_short:
+      gap_semitones: 12
+      rate: fast
+      slot_s: 0.125
+      exposure_s: 4
+      a_hz: 500.0
+      b_hz: 1000
+      triplets: 8
+      audio_file: assets/audio/g12_fast_short.wav
+    g12_fast_long:
+      gap_semitones: 12
+      rate: fast
+      slot_s: 0.125
+      exposure_s: 12
+      a_hz: 500.0
+      b_hz: 1000
+      triplets: 24
+      audio_file: assets/audio/g12_fast_long.wav
+    g12_slow_short:
+      gap_semitones: 12
+      rate: slow
+      slot_s: 0.25
+      exposure_s: 4
+      a_hz: 500.0
+      b_hz: 1000
+      triplets: 4
+      audio_file: assets/audio/g12_slow_short.wav
+    g12_slow_long:
+      gap_semitones: 12
+      rate: slow
+      slot_s: 0.25
+      exposure_s: 12
+      a_hz: 500.0
+      b_hz: 1000
+      triplets: 12
+      audio_file: assets/audio/g12_slow_long.wav
+  audio:
+    sample_rate: 48000
+    tone_s: 0.1
+    ramp_s: 0.01
+    peak: 0.12
+    b_hz: 1000
+timing:
+  fixation_duration: 4.0
+  report_duration: 5.0
+  saved_duration: 0.4
+  check_duration: 2.0
+  check_response_duration: 60.0
+stimuli:
+  instruction:
+    type: text
+    font: SimHei
+    text: '听觉流分离
+
+
+      请在安静处佩戴普通耳机，将音量从较低水平调到舒适、清楚。
+
+      不需要大音量；不适时立即停止。整个任务保持同一音量。
+
+
+      你将听到反复的“低－高－低－空拍”音序列。
+
+      有时像一条有起伏的节奏；有时像高音和低音各自成流。
+
+      每段声音结束后，报告结束前一刻的真实感受：
+
+      按1：一条声流；按2：两条声流。没有正确或错误答案。
+
+
+      听音时看中央十字，不按键；出现提问后5秒内作答。
+
+      两组各12段，组间可休息。此任务没有个人听力或能力常模。
+
+
+      按空格先试听，尚未确认听清且舒适前不会进入正式试次。'
+    color: black
+    height: 24
+    wrapWidth: 1080
+    pos: &id001
+    - 0
+    - 0
+  check_ready:
+    type: text
+    font: SimHei
+    text: '试听准备
+
+
+      请佩戴耳机，从较低音量开始。
+
+      若需调整音量，请先调整，再按空格播放两秒试听。'
+    color: black
+    height: 24
+    wrapWidth: 1080
+    pos: *id001
+  check_prompt:
+    type: text
+    font: SimHei
+    text: '正在试听
+
+
+      请检查是否听得到，以及音量是否舒适。'
+    color: black
+    height: 24
+    wrapWidth: 1080
+    pos: *id001
+  check_confirm:
+    type: text
+    font: SimHei
+    text: '刚才的声音是否清楚且舒适？
+
+
+      1　听得到且舒适，继续
+
+      2　需要调整后重听
+
+      3　没有听清或不舒适，停止
+
+
+      最多试听三次；60秒未确认也会停止。'
+    color: black
+    height: 24
+    wrapWidth: 1080
+    pos: *id001
+  fixation:
+    type: text
+    font: SimHei
+    text: +
+    color: black
+    height: 36
+    wrapWidth: 1080
+    pos: *id001
+  report_prompt:
+    type: text
+    font: SimHei
+    text: 声音结束前一刻，你听到几条声流？
+    color: black
+    height: 27
+    wrapWidth: 1080
+    pos:
+    - 0
+    - 80
+  saved:
+    type: text
+    font: SimHei
+    text: 已保存。
+    color: black
+    height: 24
+    wrapWidth: 1080
+    pos: *id001
+  block_break:
+    type: text
+    font: SimHei
+    text: '本组已完成，可以休息。
+
+
+      请保持耳机与音量不变。按空格继续下一组。'
+    color: black
+    height: 24
+    wrapWidth: 1080
+    pos: *id001
+  good_bye:
+    type: text
+    font: SimHei
+    text: '任务完成，谢谢参与。
+
+
+      按空格结束并保存数据。'
+    color: black
+    height: 24
+    wrapWidth: 1080
+    pos: *id001
+  check_failed:
+    type: text
+    font: SimHei
+    text: '试听未通过，正式任务没有开始。
+
+
+      请检查耳机或音量；如有不适请停止。
+
+      按空格结束。'
+    color: black
+    height: 24
+    wrapWidth: 1080
+    pos: *id001
+  check_audio:
+    type: sound
+    file: assets/audio/check.wav
+    volume: 1.0
+  g2_fast_short:
+    type: sound
+    file: assets/audio/g2_fast_short.wav
+    volume: 1.0
+  g2_fast_long:
+    type: sound
+    file: assets/audio/g2_fast_long.wav
+    volume: 1.0
+  g2_slow_short:
+    type: sound
+    file: assets/audio/g2_slow_short.wav
+    volume: 1.0
+  g2_slow_long:
+    type: sound
+    file: assets/audio/g2_slow_long.wav
+    volume: 1.0
+  g6_fast_short:
+    type: sound
+    file: assets/audio/g6_fast_short.wav
+    volume: 1.0
+  g6_fast_long:
+    type: sound
+    file: assets/audio/g6_fast_long.wav
+    volume: 1.0
+  g6_slow_short:
+    type: sound
+    file: assets/audio/g6_slow_short.wav
+    volume: 1.0
+  g6_slow_long:
+    type: sound
+    file: assets/audio/g6_slow_long.wav
+    volume: 1.0
+  g12_fast_short:
+    type: sound
+    file: assets/audio/g12_fast_short.wav
+    volume: 1.0
+  g12_fast_long:
+    type: sound
+    file: assets/audio/g12_fast_long.wav
+    volume: 1.0
+  g12_slow_short:
+    type: sound
+    file: assets/audio/g12_slow_short.wav
+    volume: 1.0
+  g12_slow_long:
+    type: sound
+    file: assets/audio/g12_slow_long.wav
+    volume: 1.0
+triggers:
+  map:
+    experiment_start: 1
+    experiment_end: 99
+    fixation_onset: 10
+    listening_onset: 20
+    report_onset: 30
+    report_one: 31
+    report_two: 32
+    report_missing: 39
+    saved_onset: 40
+  driver:
+    type: mock
+  policy:
+    strict: false
+  timing:
+    post_delay_s: 0.0

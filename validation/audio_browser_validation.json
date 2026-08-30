@@ -1,0 +1,518 @@
+{
+  "status": "pass",
+  "provenance": "Actual browser observations from validation-only wrapper of public Web Audio. Digital sample coverage; not acoustic latency, SPL, participant perception or exact hardware onset.",
+  "checks": [
+    {
+      "name": "all13 decoded before start UI and no autoplay source",
+      "pass": true
+    },
+    {
+      "name": "no browser audio exceptions",
+      "pass": true
+    },
+    {
+      "name": "all decoded at48000Hz stereo",
+      "pass": true
+    },
+    {
+      "name": "two readiness and24actual sources",
+      "pass": true
+    },
+    {
+      "name": "source0 running before start",
+      "pass": true
+    },
+    {
+      "name": "source0 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source0 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source1 running before start",
+      "pass": true
+    },
+    {
+      "name": "source1 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source1 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source2 running before start",
+      "pass": true
+    },
+    {
+      "name": "source2 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source2 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source3 running before start",
+      "pass": true
+    },
+    {
+      "name": "source3 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source3 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source4 running before start",
+      "pass": true
+    },
+    {
+      "name": "source4 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source4 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source5 running before start",
+      "pass": true
+    },
+    {
+      "name": "source5 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source5 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source6 running before start",
+      "pass": true
+    },
+    {
+      "name": "source6 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source6 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source7 running before start",
+      "pass": true
+    },
+    {
+      "name": "source7 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source7 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source8 running before start",
+      "pass": true
+    },
+    {
+      "name": "source8 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source8 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source9 running before start",
+      "pass": true
+    },
+    {
+      "name": "source9 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source9 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source10 running before start",
+      "pass": true
+    },
+    {
+      "name": "source10 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source10 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source11 running before start",
+      "pass": true
+    },
+    {
+      "name": "source11 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source11 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source12 running before start",
+      "pass": true
+    },
+    {
+      "name": "source12 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source12 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source13 running before start",
+      "pass": true
+    },
+    {
+      "name": "source13 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source13 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source14 running before start",
+      "pass": true
+    },
+    {
+      "name": "source14 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source14 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source15 running before start",
+      "pass": true
+    },
+    {
+      "name": "source15 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source15 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source16 running before start",
+      "pass": true
+    },
+    {
+      "name": "source16 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source16 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source17 running before start",
+      "pass": true
+    },
+    {
+      "name": "source17 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source17 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source18 running before start",
+      "pass": true
+    },
+    {
+      "name": "source18 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source18 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source19 running before start",
+      "pass": true
+    },
+    {
+      "name": "source19 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source19 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source20 running before start",
+      "pass": true
+    },
+    {
+      "name": "source20 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source20 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source21 running before start",
+      "pass": true
+    },
+    {
+      "name": "source21 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source21 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source22 running before start",
+      "pass": true
+    },
+    {
+      "name": "source22 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source22 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source23 running before start",
+      "pass": true
+    },
+    {
+      "name": "source23 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source23 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source24 running before start",
+      "pass": true
+    },
+    {
+      "name": "source24 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source24 ended callback recorded",
+      "pass": true
+    },
+    {
+      "name": "source25 running before start",
+      "pass": true
+    },
+    {
+      "name": "source25 audible PCM covered before stop",
+      "pass": true
+    },
+    {
+      "name": "source25 ended callback recorded",
+      "pass": true
+    }
+  ],
+  "observations": [
+    {
+      "source": 0,
+      "duration_s": 2,
+      "stop_elapsed_context_s": 2.0,
+      "audible_coverage_margin_s": 0.15008333333333335,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 1,
+      "duration_s": 2,
+      "stop_elapsed_context_s": 2.0,
+      "audible_coverage_margin_s": 0.15008333333333335,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 2,
+      "duration_s": 4,
+      "stop_elapsed_context_s": 4.0106666666666655,
+      "audible_coverage_margin_s": 0.4001458333333332,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 3,
+      "duration_s": 12,
+      "stop_elapsed_context_s": 11.989333333333335,
+      "audible_coverage_margin_s": 0.3894583333333337,
+      "nominal_tail_shortfall_s": 0.010666666666665492
+    },
+    {
+      "source": 4,
+      "duration_s": 4,
+      "stop_elapsed_context_s": 4.0,
+      "audible_coverage_margin_s": 0.40008333333333335,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 5,
+      "duration_s": 12,
+      "stop_elapsed_context_s": 12.0,
+      "audible_coverage_margin_s": 0.1501458333333332,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 6,
+      "duration_s": 12,
+      "stop_elapsed_context_s": 12.0,
+      "audible_coverage_margin_s": 0.1500833333333329,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 7,
+      "duration_s": 12,
+      "stop_elapsed_context_s": 12.00800000000001,
+      "audible_coverage_margin_s": 0.15012499999999918,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 8,
+      "duration_s": 4,
+      "stop_elapsed_context_s": 4.0,
+      "audible_coverage_margin_s": 0.15008333333333335,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 9,
+      "duration_s": 4,
+      "stop_elapsed_context_s": 4.0,
+      "audible_coverage_margin_s": 0.40012500000000006,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 10,
+      "duration_s": 12,
+      "stop_elapsed_context_s": 12.0,
+      "audible_coverage_margin_s": 0.4000833333333329,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 11,
+      "duration_s": 4,
+      "stop_elapsed_context_s": 4.0,
+      "audible_coverage_margin_s": 0.1501458333333332,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 12,
+      "duration_s": 12,
+      "stop_elapsed_context_s": 12.00800000000001,
+      "audible_coverage_margin_s": 0.4001458333333332,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 13,
+      "duration_s": 4,
+      "stop_elapsed_context_s": 4.0,
+      "audible_coverage_margin_s": 0.15012500000000006,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 14,
+      "duration_s": 12,
+      "stop_elapsed_context_s": 12.0,
+      "audible_coverage_margin_s": 0.1501458333333332,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 15,
+      "duration_s": 12,
+      "stop_elapsed_context_s": 12.0,
+      "audible_coverage_margin_s": 0.4000833333333329,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 16,
+      "duration_s": 4,
+      "stop_elapsed_context_s": 4.010666666666623,
+      "audible_coverage_margin_s": 0.15012500000000006,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 17,
+      "duration_s": 12,
+      "stop_elapsed_context_s": 12.0,
+      "audible_coverage_margin_s": 0.1500833333333329,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 18,
+      "duration_s": 4,
+      "stop_elapsed_context_s": 4.0,
+      "audible_coverage_margin_s": 0.1501458333333332,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 19,
+      "duration_s": 4,
+      "stop_elapsed_context_s": 4.0,
+      "audible_coverage_margin_s": 0.15008333333333335,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 20,
+      "duration_s": 4,
+      "stop_elapsed_context_s": 4.0,
+      "audible_coverage_margin_s": 0.40008333333333335,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 21,
+      "duration_s": 12,
+      "stop_elapsed_context_s": 12.0,
+      "audible_coverage_margin_s": 0.4001249999999992,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 22,
+      "duration_s": 12,
+      "stop_elapsed_context_s": 12.0,
+      "audible_coverage_margin_s": 0.15012499999999918,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 23,
+      "duration_s": 12,
+      "stop_elapsed_context_s": 12.01066666666668,
+      "audible_coverage_margin_s": 0.4001458333333332,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 24,
+      "duration_s": 4,
+      "stop_elapsed_context_s": 4.0,
+      "audible_coverage_margin_s": 0.40012500000000006,
+      "nominal_tail_shortfall_s": 0
+    },
+    {
+      "source": 25,
+      "duration_s": 4,
+      "stop_elapsed_context_s": 4.0,
+      "audible_coverage_margin_s": 0.4001458333333332,
+      "nominal_tail_shortfall_s": 0
+    }
+  ]
+}

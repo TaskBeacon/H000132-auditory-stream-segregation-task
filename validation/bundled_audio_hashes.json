@@ -1,0 +1,80 @@
+[
+  {
+    "id": "g2_fast_short",
+    "sha256": "704e870f940bfa8ca8f1aca7b586257d2f18a0ef0714430e293ce12d215ad025",
+    "bundled_path": "tmp\\task132-dist\\assets\\g2_fast_short-C4WfHAYV.wav",
+    "pass_": true
+  },
+  {
+    "id": "g2_fast_long",
+    "sha256": "a71aaf7e8f3b9935f0bc256d0d31de5c95f219e2f709a2baca5e86dc52fb3f17",
+    "bundled_path": "tmp\\task132-dist\\assets\\g2_fast_long-B1li52O7.wav",
+    "pass_": true
+  },
+  {
+    "id": "g2_slow_short",
+    "sha256": "13f0a162fdfcd788a57dbca912c87d60bb4e2b0ca4eb4dbdccc97c3740c8b1cc",
+    "bundled_path": "tmp\\task132-dist\\assets\\g2_slow_short-GPer7HR9.wav",
+    "pass_": true
+  },
+  {
+    "id": "g2_slow_long",
+    "sha256": "6de24e1fcada897d1cafa5991facbcc88b15b163533aaf7efacc775dd07425ed",
+    "bundled_path": "tmp\\task132-dist\\assets\\g2_slow_long-ApbaqpEs.wav",
+    "pass_": true
+  },
+  {
+    "id": "g6_fast_short",
+    "sha256": "2013d862c8ecda500cbdbca0386bdd5af1f243c1de56b17b952b13289c72356d",
+    "bundled_path": "tmp\\task132-dist\\assets\\g6_fast_short-CWHcd5ca.wav",
+    "pass_": true
+  },
+  {
+    "id": "g6_fast_long",
+    "sha256": "3a7b6de0d23ca283ae4838f1d1073011fc5cc5e297f64424fdbfccebee9ef1b7",
+    "bundled_path": "tmp\\task132-dist\\assets\\g6_fast_long-BJ85unJW.wav",
+    "pass_": true
+  },
+  {
+    "id": "g6_slow_short",
+    "sha256": "dfa9aef28cd61490508b32c36ea0ff94c20e54bf00fcc3ca05c6637caa7ebf6c",
+    "bundled_path": "tmp\\task132-dist\\assets\\g6_slow_short-CJ1YizFD.wav",
+    "pass_": true
+  },
+  {
+    "id": "g6_slow_long",
+    "sha256": "df40620c0b233c9137a9b7bd9fe042dda7808f39a22a3348217a171ed393a617",
+    "bundled_path": "tmp\\task132-dist\\assets\\g6_slow_long-BMICMp1M.wav",
+    "pass_": true
+  },
+  {
+    "id": "g12_fast_short",
+    "sha256": "de1d469ae08dfde8c17d784fcfa26e8021a2fc8757fa0e832ad8b16f6d8c18d1",
+    "bundled_path": "tmp\\task132-dist\\assets\\g12_fast_short-h1y2k5Dy.wav",
+    "pass_": true
+  },
+  {
+    "id": "g12_fast_long",
+    "sha256": "df7c267a58ffa3997eed6bafc431628c69db978cb9725d0cff37b3b345a9c062",
+    "bundled_path": "tmp\\task132-dist\\assets\\g12_fast_long-CKDq7863.wav",
+    "pass_": true
+  },
+  {
+    "id": "g12_slow_short",
+    "sha256": "18270af630120f24fcdb9c1106c55f9cce5d9eed3a4824d8aad6edfe8c510029",
+    "bundled_path": "tmp\\task132-dist\\assets\\g12_slow_short-D57wSRTK.wav",
+    "pass_": true
+  },
+  {
+    "id": "g12_slow_long",
+    "sha256": "92124ea34b46ad60b5b6f3368831a73aac2e234f8d0547de04746110f4c90479",
+    "bundled_path": "tmp\\task132-dist\\assets\\g12_slow_long-BxSJwH0r.wav",
+    "pass_": true
+  },
+  {
+    "id": "check",
+    "sha256": "7b73002e9cfd942a5e67a9ba598258aecc535146c8f21aa4fc0ba2d1efa03623",
+    "bundled_path": "tmp\\task132-dist\\assets\\check-CW-0nCOs.wav",
+    "pass_": true
+  }
+]

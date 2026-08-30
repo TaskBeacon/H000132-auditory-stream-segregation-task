@@ -1,0 +1,897 @@
+{
+  "status": "pass",
+  "provenance": "Synthetic browser responses via real visible UI. Original downloaded bytes preserved. All comparisons use like monotonic performance clocks, never epoch differences or acoustic claims.",
+  "outcomes": {
+    "one": 9,
+    "two": 9,
+    "missing": 6
+  },
+  "checks": [
+    {
+      "name": "24logical rows and105raw stages",
+      "pass": true
+    },
+    {
+      "name": "ids1through24",
+      "pass": true
+    },
+    {
+      "name": "exact Python schedule",
+      "pass": true
+    },
+    {
+      "name": "two of each condition",
+      "pass": true
+    },
+    {
+      "name": "actual retry then accept",
+      "pass": true
+    },
+    {
+      "name": "actual one two missing paths",
+      "pass": true
+    },
+    {
+      "name": "1: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "1: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "1: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "1: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "1: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "1: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "1: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "2: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "2: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "2: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "2: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "2: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "2: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "2: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "3: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "3: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "3: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "3: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "3: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "3: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "3: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "4: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "4: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "4: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "4: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "4: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "4: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "4: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "5: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "5: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "5: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "5: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "5: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "5: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "5: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "6: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "6: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "6: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "6: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "6: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "6: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "6: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "7: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "7: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "7: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "7: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "7: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "7: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "7: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "8: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "8: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "8: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "8: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "8: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "8: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "8: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "9: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "9: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "9: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "9: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "9: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "9: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "9: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "10: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "10: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "10: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "10: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "10: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "10: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "10: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "11: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "11: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "11: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "11: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "11: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "11: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "11: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "12: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "12: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "12: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "12: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "12: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "12: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "12: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "13: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "13: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "13: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "13: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "13: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "13: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "13: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "14: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "14: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "14: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "14: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "14: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "14: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "14: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "15: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "15: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "15: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "15: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "15: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "15: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "15: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "16: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "16: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "16: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "16: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "16: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "16: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "16: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "17: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "17: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "17: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "17: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "17: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "17: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "17: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "18: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "18: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "18: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "18: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "18: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "18: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "18: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "19: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "19: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "19: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "19: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "19: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "19: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "19: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "20: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "20: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "20: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "20: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "20: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "20: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "20: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "21: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "21: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "21: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "21: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "21: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "21: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "21: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "22: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "22: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "22: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "22: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "22: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "22: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "22: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "23: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "23: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "23: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "23: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "23: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "23: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "23: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "24: four canonical phases",
+      "pass": true
+    },
+    {
+      "name": "24: subjective score and missingness",
+      "pass": true
+    },
+    {
+      "name": "24: raw response matches reduced",
+      "pass": true
+    },
+    {
+      "name": "24: hit means valid key only",
+      "pass": true
+    },
+    {
+      "name": "24: missing has null RT and timeout",
+      "pass": true
+    },
+    {
+      "name": "24: measured phase intervals within100ms",
+      "pass": true
+    },
+    {
+      "name": "24: cached source starts within100ms of software listening onset",
+      "pass": true
+    },
+    {
+      "name": "complete summary independently recomputed",
+      "pass": true
+    },
+    {
+      "name": "every populated CSV field equals JSON",
+      "pass": true
+    },
+    {
+      "name": "real stop has zero rows and no listening",
+      "pass": true
+    }
+  ],
+  "timing_observations": [
+    {
+      "trial_id": 1,
+      "fixation_observed_s": 4.004700000047677,
+      "listening_observed_s": 4.003199999809269,
+      "report_observed_s": 5.003,
+      "cached_source_onset_delay_s": 0.00029999995231833054
+    },
+    {
+      "trial_id": 2,
+      "fixation_observed_s": 4.002400000095378,
+      "listening_observed_s": 12.00419999980926,
+      "report_observed_s": 2.7654000000953687,
+      "cached_source_onset_delay_s": 0.0002999999523041197
+    },
+    {
+      "trial_id": 3,
+      "fixation_observed_s": 4.002799999952316,
+      "listening_observed_s": 4.001200000047689,
+      "report_observed_s": 5.0024000000953635,
+      "cached_source_onset_delay_s": 0.00020000004768405688
+    },
+    {
+      "trial_id": 4,
+      "fixation_observed_s": 4.003200000047684,
+      "listening_observed_s": 12.0022999999523,
+      "report_observed_s": 0.5767999999523283,
+      "cached_source_onset_delay_s": 9.999990463427366e-05
+    },
+    {
+      "trial_id": 5,
+      "fixation_observed_s": 4.002599999904618,
+      "listening_observed_s": 12.001799999952311,
+      "report_observed_s": 0.4026000001430532,
+      "cached_source_onset_delay_s": 0.00020000004769826774
+    },
+    {
+      "trial_id": 6,
+      "fixation_observed_s": 4.002299999952328,
+      "listening_observed_s": 12.002400000095378,
+      "report_observed_s": 0.2254999999999825,
+      "cached_source_onset_delay_s": 0.00020000004769826774
+    },
+    {
+      "trial_id": 7,
+      "fixation_observed_s": 4.002299999952328,
+      "listening_observed_s": 4.002200000047679,
+      "report_observed_s": 0.2967999999523272,
+      "cached_source_onset_delay_s": 0.00010000014304978322
+    },
+    {
+      "trial_id": 8,
+      "fixation_observed_s": 4.002699999809266,
+      "listening_observed_s": 4.004800000190727,
+      "report_observed_s": 0.3400999999046519,
+      "cached_source_onset_delay_s": 0.00020000004769826774
+    },
+    {
+      "trial_id": 9,
+      "fixation_observed_s": 4.002100000143059,
+      "listening_observed_s": 12.00220000004768,
+      "report_observed_s": 0.3760000000000048,
+      "cached_source_onset_delay_s": 0.00020000004769826774
+    },
+    {
+      "trial_id": 10,
+      "fixation_observed_s": 4.00209999990463,
+      "listening_observed_s": 4.001900000095361,
+      "report_observed_s": 5.002700000047696,
+      "cached_source_onset_delay_s": 0.00040000009536811376
+    },
+    {
+      "trial_id": 11,
+      "fixation_observed_s": 4.0028999998569645,
+      "listening_observed_s": 12.003200000047684,
+      "report_observed_s": 2.8789999999999907,
+      "cached_source_onset_delay_s": 0.00010000014304978322
+    },
+    {
+      "trial_id": 12,
+      "fixation_observed_s": 4.002500000000026,
+      "listening_observed_s": 4.003600000143052,
+      "report_observed_s": 0.2862999999522913,
+      "cached_source_onset_delay_s": 0.00029999995228990883
+    },
+    {
+      "trial_id": 13,
+      "fixation_observed_s": 4.002900000095394,
+      "listening_observed_s": 12.002599999904646,
+      "report_observed_s": 0.372299999952304,
+      "cached_source_onset_delay_s": 0.00019999980924012561
+    },
+    {
+      "trial_id": 14,
+      "fixation_observed_s": 4.002700000047696,
+      "listening_observed_s": 12.001900000095361,
+      "report_observed_s": 0.39500000000003865,
+      "cached_source_onset_delay_s": 0.00020000004769826774
+    },
+    {
+      "trial_id": 15,
+      "fixation_observed_s": 4.001900000095361,
+      "listening_observed_s": 4.002999999999986,
+      "report_observed_s": 0.3250999999046371,
+      "cached_source_onset_delay_s": 0.00020000004764142432
+    },
+    {
+      "trial_id": 16,
+      "fixation_observed_s": 4.002299999952356,
+      "listening_observed_s": 12.003099999904634,
+      "report_observed_s": 5.001800000190713,
+      "cached_source_onset_delay_s": 9.99999045916411e-05
+    },
+    {
+      "trial_id": 17,
+      "fixation_observed_s": 4.002599999904646,
+      "listening_observed_s": 4.001900000095361,
+      "report_observed_s": 5.003299999952333,
+      "cached_source_onset_delay_s": 0.00030000019074805095
+    },
+    {
+      "trial_id": 18,
+      "fixation_observed_s": 4.002099999904658,
+      "listening_observed_s": 4.003200000047684,
+      "report_observed_s": 0.14659999990459482,
+      "cached_source_onset_delay_s": 0.00020000004764142432
+    },
+    {
+      "trial_id": 19,
+      "fixation_observed_s": 4.003099999904634,
+      "listening_observed_s": 4.003799999952321,
+      "report_observed_s": 0.3279000000953829,
+      "cached_source_onset_delay_s": 0.00020000004769826774
+    },
+    {
+      "trial_id": 20,
+      "fixation_observed_s": 4.002599999904646,
+      "listening_observed_s": 12.003100000143093,
+      "report_observed_s": 0.4958999998569311,
+      "cached_source_onset_delay_s": 0.00020000004769826774
+    },
+    {
+      "trial_id": 21,
+      "fixation_observed_s": 4.002999999999986,
+      "listening_observed_s": 12.00170000004772,
+      "report_observed_s": 5.001999999999953,
+      "cached_source_onset_delay_s": 0.00020000004769826774
+    },
+    {
+      "trial_id": 22,
+      "fixation_observed_s": 4.003900000095371,
+      "listening_observed_s": 12.003499999999974,
+      "report_observed_s": 0.23779999995235812,
+      "cached_source_onset_delay_s": 0.00039999985693839335
+    },
+    {
+      "trial_id": 23,
+      "fixation_observed_s": 4.002700000047696,
+      "listening_observed_s": 4.002499999999998,
+      "report_observed_s": 0.31269999980929697,
+      "cached_source_onset_delay_s": 0.00029999995228990883
+    },
+    {
+      "trial_id": 24,
+      "fixation_observed_s": 4.0022999999522995,
+      "listening_observed_s": 4.002499999999998,
+      "report_observed_s": 0.14489999985698887,
+      "cached_source_onset_delay_s": 0.00020000004769826774
+    }
+  ],
+  "download_sha256": {
+    "H000132-auditory-stream-segregation-task_raw.jsonl": "77d6836f8a5248cfb7327e928de3fd43a559e900844272a5d2e8a76bef5bdde0",
+    "H000132-auditory-stream-segregation-task_reduced.csv": "243b2e380affc9302392743785fe5f158842a08c26a096c4a61c31c57f5220c9",
+    "H000132-auditory-stream-segregation-task_reduced.json": "8e9fde016510f086fbc186f1653fda89b5d5e94b234e4e642b084b084896ed1d",
+    "H000132_audio_observations.json": "46e340ae58abf06b90a13ca1ee51dc86d9827763f4782b022922a9fa3131e12c",
+    "stop_raw.jsonl": "d8898ff311d71e945868f0d0ba1c9508ebda907365db15ca6cbeb1172ef02eb1",
+    "stop_reduced.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

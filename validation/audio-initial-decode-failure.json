@@ -1,0 +1,23 @@
+{
+  "provenance": "synthetic browser software validation; not speaker/headphone measurements",
+  "clock": "performance_ms is performance.now; context_s is AudioContext.currentTime; compare only like clocks",
+  "decodes": [],
+  "sources": [],
+  "resumes": [],
+  "errors": [
+    "EncodingError: Unable to decode audio data",
+    "EncodingError: Unable to decode audio data",
+    "EncodingError: Unable to decode audio data",
+    "EncodingError: Unable to decode audio data",
+    "EncodingError: Unable to decode audio data",
+    "EncodingError: Unable to decode audio data",
+    "EncodingError: Unable to decode audio data",
+    "EncodingError: Unable to decode audio data",
+    "EncodingError: Unable to decode audio data",
+    "EncodingError: Unable to decode audio data",
+    "EncodingError: Unable to decode audio data",
+    "EncodingError: Unable to decode audio data",
+    "EncodingError: Unable to decode audio data"
+  ],
+  "start_ui": null
+}

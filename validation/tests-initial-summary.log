@@ -1,0 +1,87 @@
+
+ RUN  v4.0.18 E:/Taskbeacon/psyflow-web-task132
+
+ ✓ tests/unit/stim-bank.test.ts (2 tests) 7ms
+ ✓ tests/unit/task-settings.test.ts (2 tests) 10ms
+ ✓ tests/unit/block-unit.test.ts (3 tests) 14ms
+ ✓ tests/unit/stage-plugin.test.ts (6 tests) 268ms
+ ✓ tests/unit/audio-preload.test.ts (4 tests) 571ms
+     ✓ waits for fetch AND decode of every sound without playing or resuming  505ms
+ ❯ ../H000132-auditory-stream-segregation-task/tests/parity.test.ts (6 tests | 2 failed) 104297ms
+     × byte-identical canonical config and all13original WAVs 104110ms
+     ✓ exact two Python balanced schedules and24logical trials 30ms
+     ✓ actual compiled conditions/phases/response and timing contracts 31ms
+     × recorder finalizers preserve1/2/missing subjective outcomes and valid denominators 43ms
+     ✓ readiness accept/retry and stop/timeout/three-repeat cap execute actual compiled branches 80ms
+     ✓ pure outcomes and summary equal exported Python fixtures including invalid/missing keys 0ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  ../H000132-auditory-stream-segregation-task/tests/parity.test.ts > ABA auditory stream canonical alignment > byte-identical canonical config and all13original WAVs
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ ../H000132-auditory-stream-segregation-task/tests/parity.test.ts:26:2
+     24| }
+     25| describe('ABA auditory stream canonical alignment',()=>{
+     26|  it('byte-identical canonical config and all13original WAVs',()=>{
+       |  ^
+     27|   expect(fs.readFileSync(`${root}/config/config.yaml`).equals(fs.readF…
+     28|   const manifest=JSON.parse(fs.readFileSync(`${root}/assets/manifest.j…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  ../H000132-auditory-stream-segregation-task/tests/parity.test.ts > ABA auditory stream canonical alignment > recorder finalizers preserve1/2/missing subjective outcomes and valid denominators
+AssertionError: expected { by_condition: { …(13) }, …(1) } to deeply equal { by_condition: { …(12) }, …(1) }
+
+- Expected
++ Received
+
+@@ -48,12 +48,12 @@
+        "two": 1,
+        "two_stream_fraction": 0.5,
+        "valid": 2,
+      },
+      "g2_slow_short": {
+-       "missing": 1,
+-       "total": 2,
++       "missing": 0,
++       "total": 1,
+        "two": 0,
+        "two_stream_fraction": 0,
+        "valid": 1,
+      },
+      "g6_fast_long": {
+@@ -81,9 +81,16 @@
+        "missing": 1,
+        "total": 2,
+        "two": 0,
+        "two_stream_fraction": 0,
+        "valid": 1,
++     },
++     "undefined": {
++       "missing": 1,
++       "total": 1,
++       "two": 0,
++       "two_stream_fraction": null,
++       "valid": 0,
+      },
+    },
+    "interpretation": "subjective endpoint reports; no threshold or accuracy estimate",
+  }
+
+ ❯ ../H000132-auditory-stream-segregation-task/tests/parity.test.ts:47:40
+     45|   const {rows,raw}=execute(['1']);expect(rows).toHaveLength(24);expect…
+     46|   expect(rows.slice(0,3).map(r=>[r.stream_count,r.two_stream,r.missing…
+     47|   expect(rows.at(-1)?.session_summary).toEqual(summarize(rows));expect…
+       |                                        ^
+     48|   expect(rows.every(r=>!Object.hasOwn(r,'accuracy'))).toBe(true);
+     49|  });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed | 5 passed (6)
+      Tests  2 failed | 21 passed (23)
+   Start at  07:13:18
+   Duration  107.42s (transform 1.14s, setup 0ms, import 2.00s, tests 105.17s, environment 11.54s)
+

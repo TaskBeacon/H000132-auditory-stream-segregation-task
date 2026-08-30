@@ -1,0 +1,14 @@
+[
+  {
+    "level": "error",
+    "message": "EncodingError: Unable to decode audio data",
+    "timestamp": "2026-08-30T23:20:29.559Z",
+    "url": "http://127.0.0.1:4192/assets/index-DxiB-L01.js"
+  },
+  {
+    "level": "error",
+    "message": "EncodingError: Unable to decode audio data",
+    "timestamp": "2026-08-30T23:20:41.881Z",
+    "url": "http://127.0.0.1:4192/assets/index-DxiB-L01.js"
+  }
+]

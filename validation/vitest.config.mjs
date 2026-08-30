@@ -1,0 +1,3 @@
+import {fileURLToPath} from 'node:url';
+const at=(relative)=>fileURLToPath(new URL(relative,import.meta.url)).replaceAll('\\','/');
+export default {root:at('../../psyflow-web-task132/'),cacheDir:at('../../tmp/task132-vitest-cache/'),resolve:{alias:{'psyflow-web':at('../../psyflow-web-task132/src/index.ts')}},server:{fs:{allow:[at('../../')]}},test:{environment:'jsdom',globals:true,include:[at('../tests/parity.test.ts'),'tests/unit/audio-preload.test.ts','tests/unit/stage-plugin.test.ts','tests/unit/task-settings.test.ts','tests/unit/stim-bank.test.ts','tests/unit/block-unit.test.ts','tests/unit/reducer.test.ts','tests/unit/csv.test.ts']}};

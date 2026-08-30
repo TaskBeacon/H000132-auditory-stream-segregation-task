@@ -1,0 +1,86 @@
+{
+  "schedules": [
+    [
+      "g2_slow_short",
+      "g12_slow_long",
+      "g6_slow_short",
+      "g2_fast_long",
+      "g6_fast_long",
+      "g12_fast_long",
+      "g6_fast_short",
+      "g12_slow_short",
+      "g6_slow_long",
+      "g2_fast_short",
+      "g2_slow_long",
+      "g12_fast_short"
+    ],
+    [
+      "g2_fast_long",
+      "g6_slow_long",
+      "g12_fast_short",
+      "g6_fast_long",
+      "g2_fast_short",
+      "g6_fast_short",
+      "g6_slow_short",
+      "g12_slow_long",
+      "g12_fast_long",
+      "g2_slow_long",
+      "g12_slow_short",
+      "g2_slow_short"
+    ]
+  ],
+  "fixtures": [
+    {
+      "response": "1",
+      "rt": 0.25,
+      "outcome": {
+        "stream_count": 1,
+        "two_stream": false,
+        "missing_response": false,
+        "report_rt_s": 0.25
+      }
+    },
+    {
+      "response": "2",
+      "rt": 0.25,
+      "outcome": {
+        "stream_count": 2,
+        "two_stream": true,
+        "missing_response": false,
+        "report_rt_s": 0.25
+      }
+    },
+    {
+      "response": null,
+      "rt": 0.25,
+      "outcome": {
+        "stream_count": null,
+        "two_stream": null,
+        "missing_response": true,
+        "report_rt_s": null
+      }
+    },
+    {
+      "response": "x",
+      "rt": 0.25,
+      "outcome": {
+        "stream_count": null,
+        "two_stream": null,
+        "missing_response": true,
+        "report_rt_s": null
+      }
+    }
+  ],
+  "summary": {
+    "by_condition": {
+      "fixture": {
+        "total": 4,
+        "valid": 2,
+        "two": 1,
+        "missing": 2,
+        "two_stream_fraction": 0.5
+      }
+    },
+    "interpretation": "subjective endpoint reports; no threshold or accuracy estimate"
+  }
+}
