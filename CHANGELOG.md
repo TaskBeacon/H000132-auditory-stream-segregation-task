@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## Unreleased — 2026-12-12
+
+### Fixed
+- Export subject code, actual block seed and demo status. Correct report stimulus IDs.
+
+### Changed
+- Check metadata against the WAV manifest and reject incomplete or unbalanced blocks.
+
 ## [0.1.0] - 2026-08-31
 
 ### Added

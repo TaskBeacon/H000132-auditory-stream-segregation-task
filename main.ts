@@ -1,8 +1,10 @@
 import {BlockUnit,StimBank,SubInfo,TaskSettings,TrialBuilder,mountTaskApp,next_trial_id,parsePsyflowConfig,preloadPsyflowAudio,reset_trial_counter,type CompiledTrial} from 'psyflow-web';
 import {run_trial} from './src/run_trial';
-import {summarize,type Settings} from './src/utils';
+import {summarize,validateProtocol,type Settings} from './src/utils';
 import {audioAssets} from './src/audio_assets';
 export function buildTrials(settings:Settings,stimBank:StimBank):CompiledTrial[] {
+ validateProtocol(settings);
+ settings.block_seed=Array.from({length:settings.total_blocks},(_,i)=>Number(settings.overall_seed)+i);
  reset_trial_counter();const trials:CompiledTrial[]=[];let ready=false,continueChecks=true;
  const wait=(id:string,when:()=>boolean=()=>true)=>{const t=new TrialBuilder({trial_id:id,block_id:id,trial_index:-1,condition:id}).excludeFromReduced();
   t.unit(id).when(when).addStim(stimBank.get(id)).waitAndContinue({keys:[String(settings.continue_key)]});trials.push(t.build());};
@@ -18,9 +20,10 @@ export function buildTrials(settings:Settings,stimBank:StimBank):CompiledTrial[]
  }
  for(let blockIdx=0;blockIdx<Number(settings.total_blocks);blockIdx++){
   const blockId=`stream_${blockIdx+1}`,block=new BlockUnit({block_id:blockId,block_idx:blockIdx,settings,n_trials:Number(settings.trial_per_block)});
-  block.seed=Number(settings.overall_seed)+blockIdx;block.generate_conditions({weights:settings.resolve_condition_weights()});
+  block.generate_conditions({weights:settings.resolve_condition_weights()});
   block.conditions.forEach((condition,index)=>{
    const t=new TrialBuilder({trial_id:next_trial_id(),block_id:blockId,trial_index:index,condition});t.setTrialState('block_idx',blockIdx);
+   t.setTrialState('schedule_seed',block.seed);
    run_trial(t,condition,{settings,stimBank,isReady:()=>ready});
    if(blockIdx===Number(settings.total_blocks)-1&&index===block.conditions.length-1)t.finalize((s,r,h)=>{if(s.units.report)h.setTrialState('session_summary',summarize([...r.getReducedRows(),{condition:s.condition,...s.trial_state}]));});
    trials.push(t.build());

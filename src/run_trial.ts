@@ -2,10 +2,13 @@ import {set_trial_context,type TrialBuilder,type StimBank,type StimRef} from 'ps
 import {scoreReport,type Settings,type ConditionSpec} from './utils';
 export function run_trial(trial:TrialBuilder,condition:string,{settings,stimBank,isReady=()=>true}:{settings:Settings;stimBank:StimBank;isReady?:()=>boolean}):TrialBuilder {
  const spec=(settings.condition_specs as Record<string,ConditionSpec>)[condition],triggers=settings.triggers as Record<string,number>;
- Object.entries({...spec,material_version:settings.material_version,synthetic_fixture:Boolean(settings.synthetic_fixture)}).forEach(([k,v])=>trial.setTrialState(k,v));
+ const demo=settings.preview_mode==='demo';
+ Object.entries({...spec,material_version:settings.material_version,synthetic_fixture:demo,
+  subject_id:settings.subject_id==null?null:Number(settings.subject_id),run_mode:demo?'demo':'human'
+ }).forEach(([k,v])=>trial.setTrialState(k,v));
  const unit=(phase:string,stims:StimRef[],keys:string[]=[],duration:number|null=null)=>{
   const u=trial.unit(phase).when(isReady).addStim(...stims);
-  set_trial_context(u,{trial_id:trial.trial_id,phase,deadline_s:duration,valid_keys:keys,block_id:trial.block_id,condition_id:condition,stim_id:phase==='listening'?condition:phase,task_factors:{...spec}});return u;
+  set_trial_context(u,{trial_id:trial.trial_id,phase,deadline_s:duration,valid_keys:keys,block_id:trial.block_id,condition_id:condition,stim_id:phase==='listening'?condition:phase==='report'?'report_prompt':phase,task_factors:{...spec}});return u;
  };
  unit('fixation',[stimBank.get('fixation')],[],Number(settings.fixation_duration)).show({duration:Number(settings.fixation_duration),onset_trigger:triggers.fixation_onset}).to_dict();
  unit('listening',[stimBank.get('fixation'),stimBank.get(condition)],[],spec.exposure_s).show({duration:spec.exposure_s,onset_trigger:triggers.listening_onset}).to_dict();

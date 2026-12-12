@@ -24,6 +24,27 @@ function execute(readiness:(string|null)[],reportKeys:(string|null)[]=['1','2',n
  }return {rows:recorder.getReducedRows(),raw:recorder.getRawRows(),seen};
 }
 describe('ABA auditory stream canonical alignment',()=>{
+ it('exports demo status and the actual seed without conflating real ID 999 with the demo',()=>{
+  for(const demo of [true,false]){
+   const {cfg,settings}=build();
+   settings.add_subinfo({subject_id:999,...(demo?{preview_mode:'demo'}:{})});
+   const trials=buildTrials(settings,new StimBank(cfg.stim_config)).filter(t=>typeof t.trial_id==='number');
+   expect(settings.block_seed).toEqual([132031,132032]);
+   for(const [i,t] of trials.entries()){
+    expect(t.trial_state).toMatchObject({subject_id:999,run_mode:demo?'demo':'human',synthetic_fixture:demo,
+     schedule_seed:i<12?132031:132032});
+    expect(t.units[2].context?.stim_id).toBe('report_prompt');
+   }
+  }
+ });
+ it('refuses incomplete blocks and duration drift before playback',()=>{
+  const {cfg,settings}=build(),bank=new StimBank(cfg.stim_config);
+  const specs=settings.condition_specs as Record<string,{exposure_s:number}>;
+  specs[settings.conditions[0]].exposure_s=3;
+  expect(()=>buildTrials(settings,bank)).toThrow(/metadata/);
+  settings.conditions[0]=settings.conditions[1];
+  expect(()=>buildTrials(settings,bank)).toThrow(/distinct/);
+ });
  it('byte-identical canonical config and all13original WAVs',()=>{
   expect(fs.readFileSync(`${root}/config/config.yaml`).equals(fs.readFileSync(`${root}/../T000132-auditory-stream-segregation-task/config/config.yaml`))).toBe(true);
   const manifest=JSON.parse(fs.readFileSync(`${root}/assets/manifest.json`,'utf8'));

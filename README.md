@@ -7,7 +7,7 @@
 | URL / Repository | https://github.com/TaskBeacon/H000132-auditory-stream-segregation-task |
 | Short Description | ABA-family subjective stream grouping, source-only shared-runner port |
 | Created By | TaskBeacon |
-| Date Updated | 2026-08-31 |
+| Date Updated | 2026-12-12 |
 | PsyFlow Version | psyflow-web 08041fd or newer, TAPS v0.2.0 |
 | Modality | behavior / audio |
 | Language | Chinese / SimHei |
@@ -42,6 +42,8 @@ Canonical [T000132](https://github.com/TaskBeacon/T000132-auditory-stream-segreg
 No adaptive controller. Missing reports remain null and are excluded from valid-report denominators. Summary gives total/valid/missing/two counts and two-stream fraction by condition. Readiness failure prevents all experimental trials and reduced rows. Raw startup rows preserve attempted confirmations; native readiness uses a separate sidecar. The generic `report_hit` denotes a valid key, not perceptual accuracy.
 
 ## 3. Configuration Summary
+
+Reduced rows include `subject_id`, `run_mode` (human or demo) and `schedule_seed` (132031 and 132032 by block). The runner's demo option sets `synthetic_fixture` to true. A manually entered ID of 999 still follows the human path. Exclude demos and operator tests from participant analyses. Session setup checks the condition metadata and nominal exposure against the audio manifest. Verify WAV hashes against the canonical files with the parity tests before deployment. Successful decoding alone cannot establish acoustic delivery.
 The public config is byte-identical to T. Public default remains the full24-trial protocol. Source-only task: use [the shared runner](https://taskbeacon.github.io/psyflow-web/?task=H000132-auditory-stream-segregation-task), not a per-task app shell.
 
 | Parameter | Value |
